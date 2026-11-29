@@ -23,6 +23,7 @@ Programmer and IT student focused on building practical solutions and continuous
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 ![Proxmox](https://img.shields.io/badge/proxmox-%23E57000.svg?style=for-the-badge&logo=proxmox&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23003366.svg?style=for-the-badge&logo=latex&logoColor=white)
 
 ## 📊 GitHub Stats
 
